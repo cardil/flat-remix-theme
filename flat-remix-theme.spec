@@ -1,20 +1,18 @@
-%global version_git 20190604
+%global vergit  20190901
 
 Name:           flat-remix-theme
-Version:        0.0.%{version_git}
-Release:        2%{?dist}
+Version:        0.0.%{vergit}
+Release:        1%{?dist}
 Summary:        Pretty simple theme inspired on material design
 
 License:        GPLv3+
 URL:            https://drasite.com/flat-remix-gtk
-Source:         https://github.com/daniruiz/flat-remix-gtk/archive/%{version_git}/%{name}-%{version}.tar.gz
-
+Source:         https://github.com/daniruiz/flat-remix-gtk/archive/%{vergit}/%{name}-%{version}.tar.gz
 BuildArch:      noarch
 
 Requires:       flat-remix-gtk2-theme
 Requires:       flat-remix-gtk3-theme
 Requires:       flat-remix-icon-theme
-
 Recommends:     gnome-shell-theme-flat-remix
 
 %global _description \
@@ -23,27 +21,30 @@ design following a modern design using "flat" colors with high contrasts and\
 sharp borders.\
 \
 Themes:\
-• Flat Remix GTK\
-• Flat Remix GTK Dark\
-• Flat Remix GTK Darker\
-• Flat Remix GTK Darkest\
+- Flat Remix GTK\
+- Flat Remix GTK Dark\
+- Flat Remix GTK Darker\
+- Flat Remix GTK Darkest\
 \
 Variants:\
-• Solid: Theme without transparency\
-• No Border: Darkest theme without white window border
+- Solid: Theme without transparency\
+- No Border: Darkest theme without white window border
 
 %description %{_description}
 
 This meta package contains complete Flat Remix theme.
 
+
 %package     -n flat-remix-gtk2-theme
 Summary:        GTK+ 2 support for the Flat Remix GTK theme
 Requires:       adwaita-gtk2-theme
+Requires:       gtk2%{?_isa}
 Recommends:     flat-remix-gtk3-theme
 
 %description -n flat-remix-gtk2-theme %{_description}
 
 This package contains GTK+ 2 theme.
+
 
 %package     -n flat-remix-gtk3-theme
 Summary:        GTK+ 3 support for the Flat Remix GTK theme
@@ -55,29 +56,36 @@ Suggests:       flat-remix-theme
 
 This package contains GTK+ 3 theme.
 
+
 %prep
-%autosetup -n flat-remix-gtk-%{version_git}
+%autosetup -n flat-remix-gtk-%{vergit}
 
 %install
 %make_install
 
 %files
-%dir %{_datadir}/themes/*/
+%{_datadir}/themes/*/cinnamon
 %{_datadir}/themes/*/index.theme
-
-%files -n flat-remix-gtk2-theme
-%dir %{_datadir}/themes/*/
-%{_datadir}/themes/*/gtk-2.0
 %{_datadir}/themes/*/metacity-1
 %{_datadir}/themes/*/xfwm4
+%dir %{_datadir}/themes/*/
+
+%files -n flat-remix-gtk2-theme
+%license LICENSE
+%doc README.md CHANGELOG
+%{_datadir}/themes/*/gtk-2.0
+%dir %{_datadir}/themes/*/
 
 %files -n flat-remix-gtk3-theme
-%doc README.md
 %license LICENSE
-%dir %{_datadir}/themes/*/
+%doc README.md CHANGELOG
 %{_datadir}/themes/*/gtk-3.0
+%dir %{_datadir}/themes/*/
 
 %changelog
+* Fri Sep 13 2019 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20190901-1
+- Update to 20190901
+
 * Thu Jul 25 2019 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20190604-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_31_Mass_Rebuild
 
