@@ -1,4 +1,4 @@
-%global vergit  20190901
+%global vergit  20191224
 
 Name:           flat-remix-theme
 Version:        0.0.%{vergit}
@@ -15,20 +15,20 @@ Requires:       flat-remix-gtk3-theme
 Requires:       flat-remix-icon-theme
 Recommends:     gnome-shell-theme-flat-remix
 
-%global _description \
-Flat Remix GTK theme is a pretty simple GTK window theme inspired on material\
-design following a modern design using "flat" colors with high contrasts and\
-sharp borders.\
-\
-Themes:\
-- Flat Remix GTK\
-- Flat Remix GTK Dark\
-- Flat Remix GTK Darker\
-- Flat Remix GTK Darkest\
-\
-Variants:\
-- Solid: Theme without transparency\
-- No Border: Darkest theme without white window border
+%global _description %{expand:
+Flat Remix GTK theme is a pretty simple GTK window theme inspired on material
+design following a modern design using "flat" colors with high contrasts and
+sharp borders.
+
+Themes:
+- Flat Remix GTK
+- Flat Remix GTK Dark
+- Flat Remix GTK Darker
+- Flat Remix GTK Darkest
+
+Variants:
+- Solid: Theme without transparency
+- No Border: Darkest theme without white window border}
 
 %description %{_description}
 
@@ -60,29 +60,35 @@ This package contains GTK+ 3 theme.
 %prep
 %autosetup -n flat-remix-gtk-%{vergit}
 
+
 %install
 %make_install
 
+
 %files
-%{_datadir}/themes/*/cinnamon
+%{_datadir}/themes/*/cinnamon/
 %{_datadir}/themes/*/index.theme
-%{_datadir}/themes/*/metacity-1
-%{_datadir}/themes/*/xfwm4
+%{_datadir}/themes/*/metacity-1/
+%{_datadir}/themes/*/xfwm4/
 %dir %{_datadir}/themes/*/
 
 %files -n flat-remix-gtk2-theme
 %license LICENSE
 %doc README.md CHANGELOG
-%{_datadir}/themes/*/gtk-2.0
+%{_datadir}/themes/*/gtk-2.0/
 %dir %{_datadir}/themes/*/
 
 %files -n flat-remix-gtk3-theme
 %license LICENSE
 %doc README.md CHANGELOG
-%{_datadir}/themes/*/gtk-3.0
+%{_datadir}/themes/*/gtk-3.0/
 %dir %{_datadir}/themes/*/
 
+
 %changelog
+* Fri Jan 03 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20191224-1
+- Update to 20191224
+
 * Fri Sep 13 2019 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20190901-1
 - Update to 20190901
 
