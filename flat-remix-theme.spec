@@ -1,8 +1,8 @@
-%global vergit  20191224
+%global vergit  20200718
 
 Name:           flat-remix-theme
 Version:        0.0.%{vergit}
-Release:        2%{?dist}
+Release:        1%{?dist}
 Summary:        Pretty simple theme inspired on material design
 
 License:        GPLv3+
@@ -37,6 +37,7 @@ This meta package contains complete Flat Remix theme.
 
 %package     -n flat-remix-gtk2-theme
 Summary:        GTK+ 2 support for the Flat Remix GTK theme
+
 Requires:       adwaita-gtk2-theme
 Requires:       gtk2%{?_isa}
 Recommends:     flat-remix-gtk3-theme
@@ -48,6 +49,7 @@ This package contains GTK+ 2 theme.
 
 %package     -n flat-remix-gtk3-theme
 Summary:        GTK+ 3 support for the Flat Remix GTK theme
+
 Requires:       gtk3%{?_isa}
 Recommends:     flat-remix-gtk2-theme
 Suggests:       flat-remix-theme
@@ -86,6 +88,9 @@ This package contains GTK+ 3 theme.
 
 
 %changelog
+* Thu Jul 23 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20200718-1
+- Update to 20200718
+
 * Tue Jan 28 2020 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20191224-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_32_Mass_Rebuild
 
