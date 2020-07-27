@@ -2,7 +2,7 @@
 
 Name:           flat-remix-theme
 Version:        0.0.%{vergit}
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Pretty simple theme inspired on material design
 
 License:        GPLv3+
@@ -88,6 +88,9 @@ This package contains GTK+ 3 theme.
 
 
 %changelog
+* Mon Jul 27 2020 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20200718-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_33_Mass_Rebuild
+
 * Thu Jul 23 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20200718-1
 - Update to 20200718
 
