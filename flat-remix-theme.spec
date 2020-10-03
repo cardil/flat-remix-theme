@@ -1,8 +1,8 @@
-%global vergit 20200718
+%global vergit 20201001
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
-Release: 2%{?dist}
+Release: 1%{?dist}
 Summary: Pretty simple theme inspired on material design
 BuildArch: noarch
 
@@ -89,6 +89,9 @@ This package contains GTK+ 3 theme.
 
 
 %changelog
+* Sat Oct  3 17:39:13 EEST 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20201001-1
+- Update to 20201001
+
 * Mon Jul 27 2020 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20200718-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_33_Mass_Rebuild
 
