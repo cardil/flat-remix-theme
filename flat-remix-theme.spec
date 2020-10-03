@@ -1,19 +1,20 @@
-%global vergit  20200718
+%global vergit 20200718
 
-Name:           flat-remix-theme
-Version:        0.0.%{vergit}
-Release:        2%{?dist}
-Summary:        Pretty simple theme inspired on material design
+Name: flat-remix-theme
+Version: 0.0.%{vergit}
+Release: 2%{?dist}
+Summary: Pretty simple theme inspired on material design
+BuildArch: noarch
 
-License:        GPLv3+
-URL:            https://drasite.com/flat-remix-gtk
-Source:         https://github.com/daniruiz/flat-remix-gtk/archive/%{vergit}/%{name}-%{version}.tar.gz
-BuildArch:      noarch
+License: GPLv3+
+URL: https://drasite.com/flat-remix-gtk
+Source: https://github.com/daniruiz/flat-remix-gtk/archive/%{vergit}/%{name}-%{version}.tar.gz
 
-Requires:       flat-remix-gtk2-theme
-Requires:       flat-remix-gtk3-theme
-Requires:       flat-remix-icon-theme
-Recommends:     gnome-shell-theme-flat-remix
+Requires: flat-remix-gtk2-theme
+Requires: flat-remix-gtk3-theme
+Requires: flat-remix-icon-theme
+
+Recommends: gnome-shell-theme-flat-remix
 
 %global _description %{expand:
 Flat Remix GTK theme is a pretty simple GTK window theme inspired on material
@@ -35,24 +36,24 @@ Variants:
 This meta package contains complete Flat Remix theme.
 
 
-%package     -n flat-remix-gtk2-theme
-Summary:        GTK+ 2 support for the Flat Remix GTK theme
+%package -n flat-remix-gtk2-theme
+Summary: GTK+ 2 support for the Flat Remix GTK theme
 
-Requires:       adwaita-gtk2-theme
-Requires:       gtk2%{?_isa}
-Recommends:     flat-remix-gtk3-theme
+Requires: adwaita-gtk2-theme
+Requires: gtk2%{?_isa}
+Recommends: flat-remix-gtk3-theme
 
 %description -n flat-remix-gtk2-theme %{_description}
 
 This package contains GTK+ 2 theme.
 
 
-%package     -n flat-remix-gtk3-theme
-Summary:        GTK+ 3 support for the Flat Remix GTK theme
+%package -n flat-remix-gtk3-theme
+Summary: GTK+ 3 support for the Flat Remix GTK theme
 
-Requires:       gtk3%{?_isa}
-Recommends:     flat-remix-gtk2-theme
-Suggests:       flat-remix-theme
+Requires: gtk3%{?_isa}
+Recommends: flat-remix-gtk2-theme
+Suggests: flat-remix-theme
 
 %description -n flat-remix-gtk3-theme %{_description}
 
