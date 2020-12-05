@@ -1,4 +1,4 @@
-%global vergit 20201001
+%global vergit 20201129
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
@@ -89,6 +89,9 @@ This package contains GTK+ 3 theme.
 
 
 %changelog
+* Sat Dec  5 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20201129-1
+- Update to 20201129
+
 * Sat Oct  3 17:39:13 EEST 2020 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20201001-1
 - Update to 20201001
 
