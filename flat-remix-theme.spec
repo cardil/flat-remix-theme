@@ -10,6 +10,8 @@ License: GPLv3+
 URL: https://drasite.com/flat-remix-gtk
 Source: https://github.com/daniruiz/flat-remix-gtk/archive/%{vergit}/%{name}-%{version}.tar.gz
 
+BuildRequires: make
+
 Requires: flat-remix-gtk2-theme
 Requires: flat-remix-gtk3-theme
 Requires: flat-remix-icon-theme
