@@ -1,8 +1,8 @@
-%global vergit 20201129
+%global vergit 20211223
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
-Release: 3%{?dist}
+Release: 1%{?dist}
 Summary: Pretty simple theme inspired on material design
 BuildArch: noarch
 
@@ -14,6 +14,7 @@ BuildRequires: make
 
 Requires: flat-remix-gtk2-theme
 Requires: flat-remix-gtk3-theme
+Requires: flat-remix-gtk4-theme
 Requires: flat-remix-icon-theme
 
 Recommends: gnome-shell-theme-flat-remix
@@ -24,14 +25,14 @@ design following a modern design using "flat" colors with high contrasts and
 sharp borders.
 
 Themes:
-- Flat Remix GTK
-- Flat Remix GTK Dark
-- Flat Remix GTK Darker
-- Flat Remix GTK Darkest
+  * Flat Remix GTK
+  * Flat Remix GTK Dark
+  * Flat Remix GTK Darker
+  * Flat Remix GTK Darkest
 
 Variants:
-- Solid: Theme without transparency
-- No Border: Darkest theme without white window border}
+  * Solid: Theme without transparency
+  * No Border: Darkest theme without white window border}
 
 %description %{_description}
 
@@ -42,8 +43,9 @@ This meta package contains complete Flat Remix theme.
 Summary: GTK+ 2 support for the Flat Remix GTK theme
 
 Requires: adwaita-gtk2-theme
-Requires: gtk2%{?_isa}
+Requires: gtk2
 Recommends: flat-remix-gtk3-theme
+Recommends: flat-remix-gtk4-theme
 
 %description -n flat-remix-gtk2-theme %{_description}
 
@@ -53,13 +55,27 @@ This package contains GTK+ 2 theme.
 %package -n flat-remix-gtk3-theme
 Summary: GTK+ 3 support for the Flat Remix GTK theme
 
-Requires: gtk3%{?_isa}
+Requires: gtk3
 Recommends: flat-remix-gtk2-theme
+Recommends: flat-remix-gtk4-theme
 Suggests: flat-remix-theme
 
 %description -n flat-remix-gtk3-theme %{_description}
 
 This package contains GTK+ 3 theme.
+
+
+%package -n flat-remix-gtk4-theme
+Summary: GTK+ 3 support for the Flat Remix GTK theme
+
+Requires: gtk4
+Recommends: flat-remix-gtk2-theme
+Recommends: flat-remix-gtk3-theme
+Suggests: flat-remix-theme
+
+%description -n flat-remix-gtk4-theme %{_description}
+
+This package contains GTK 4 theme.
 
 
 %prep
@@ -89,8 +105,18 @@ This package contains GTK+ 3 theme.
 %{_datadir}/themes/*/gtk-3.0/
 %dir %{_datadir}/themes/*/
 
+%files -n flat-remix-gtk4-theme
+%license LICENSE
+%doc README.md CHANGELOG
+%{_datadir}/themes/*/gtk-4.0/
+%dir %{_datadir}/themes/*/
+
 
 %changelog
+* Tue Dec 28 2021 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20211223-1
+- chore(update): 20211223
+- build: Add flat-remix-gtk4-theme subpackage
+
 * Wed Jul 21 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20201129-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
 
