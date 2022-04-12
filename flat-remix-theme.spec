@@ -1,8 +1,8 @@
-%global vergit 20211223
+%global vergit 20220330
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
-Release: 2%{?dist}
+Release: 1%{?dist}
 Summary: Pretty simple theme inspired on material design
 BuildArch: noarch
 
@@ -109,10 +109,14 @@ This package contains GTK 4 theme.
 %license LICENSE
 %doc README.md CHANGELOG
 %{_datadir}/themes/*/gtk-4.0/
+%{_datadir}/themes/Flat-Remix-LibAdwaita-*/*
 %dir %{_datadir}/themes/*/
 
 
 %changelog
+* Sat Apr 09 2022 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20220330-1
+- chore(update): 20220330
+
 * Thu Jan 20 2022 Fedora Release Engineering <releng@fedoraproject.org> - 0.0.20211223-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
 
