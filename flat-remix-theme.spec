@@ -1,4 +1,4 @@
-%global vergit 20220330
+%global vergit 20220412
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
@@ -114,6 +114,9 @@ This package contains GTK 4 theme.
 
 
 %changelog
+* Thu Apr 14 2022 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20220412-1
+- chore(update): 20220412
+
 * Sat Apr 09 2022 Artem Polishchuk <ego.cordatus@gmail.com> - 0.0.20220330-1
 - chore(update): 20220330
 
