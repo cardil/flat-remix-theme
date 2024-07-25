@@ -6,7 +6,8 @@ Release: %autorelease
 Summary: Pretty simple theme inspired on material design
 BuildArch: noarch
 
-License: GPLv3+
+# Automatically converted from old format: GPLv3+ - review is highly recommended.
+License: GPL-3.0-or-later
 URL: https://drasite.com/flat-remix-gtk
 Source: https://github.com/daniruiz/flat-remix-gtk/archive/%{vergit}/%{name}-%{version}.tar.gz
 
