@@ -1,4 +1,4 @@
-%global vergit 20220627
+%global vergit 20240730
 
 Name: flat-remix-theme
 Version: 0.0.%{vergit}
@@ -110,7 +110,9 @@ This package contains GTK 4 theme.
 %license LICENSE
 %doc README.md CHANGELOG
 %{_datadir}/themes/*/gtk-4.0/
-%{_datadir}/themes/Flat-Remix-LibAdwaita-*/*
+%{_datadir}/themes/*/libadwaita/*
+%exclude %{_datadir}/themes/*/install.sh
+%exclude %{_datadir}/themes/*/uninstall.sh
 %dir %{_datadir}/themes/*/
 
 
